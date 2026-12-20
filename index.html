@@ -14,9 +14,9 @@
 body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0f0f0f;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:1.5rem;}
 .card{background:#1a1a1a;border-radius:24px;box-shadow:0 12px 48px rgba(0,0,0,0.5);max-width:420px;width:100%;overflow:hidden;border:1px solid #2a2a2a;}
 .bar{height:6px;background:linear-gradient(90deg,#F97316,#fb923c);}
-.lang-btn{position:absolute;top:12px;right:12px;background:rgba(0,0,0,0.55);color:#F97316;border:1.5px solid #F97316;border-radius:20px;padding:5px 14px;font-size:12px;font-weight:700;cursor:pointer;backdrop-filter:blur(4px);z-index:10;transition:all 0.2s;}
+.lang-btn{position:absolute;top:12px;right:12px;background:rgba(0,0,0,0.62);color:#fff;border:1.5px solid rgba(255,255,255,0.45);border-radius:20px;padding:7px 16px;font-size:13px;font-weight:700;letter-spacing:0.02em;cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 2px 10px rgba(0,0,0,0.35);z-index:10;transition:all 0.2s;}
 [dir=rtl] .lang-btn{right:auto;left:12px;}
-.lang-btn:hover{background:#F97316;color:#000;}
+.lang-btn:hover,.lang-btn:active{background:#fff;color:#111;border-color:#fff;}
 .hero{position:relative;width:100%;height:340px;overflow:hidden;}
 .hero img.photo{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;}
 .hero-overlay{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(0,0,0,0.85),transparent);padding:1.5rem 1.5rem 1.25rem;}
