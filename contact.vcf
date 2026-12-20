@@ -1,0 +1,21 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Elsabongy;Abdelrahman;;;
+FN:Abdelrahman Elsabongy
+ORG:Boyot
+TITLE:Business Development Specialist
+TEL;TYPE=CELL,VOICE,pref:+201028508489
+TEL;TYPE=WORK,VOICE:+20227950070
+EMAIL;TYPE=INTERNET,WORK,pref:asabongy@boyot.app
+item1.URL:https://www.boyot.app
+item1.X-ABLabel:Website
+item2.URL:https://www.linkedin.com/in/abdelrahman-elsabongy-513552289/
+item2.X-ABLabel:LinkedIn
+item3.URL:https://abdelrahmanelsabongy-26.github.io/business-card/
+item3.X-ABLabel:Digital Card
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/abdelrahman-elsab
+ ongy-513552289/
+ADR;TYPE=WORK:;;1081 Corniche El Nile\, Garden City;Cairo;;;Egypt
+NOTE:عبدالرحمن الصابونجي – أخصائي تطوير أع
+ مال\, بيووت
+END:VCARD

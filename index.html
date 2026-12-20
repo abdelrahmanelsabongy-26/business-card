@@ -2,16 +2,23 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
 <title>Abdelrahman Elsabongy – Boyot</title>
 <meta name="description" content="Abdelrahman Elsabongy – Business Development Specialist at Boyot"/>
 <meta name="theme-color" content="#0f0f0f"/>
+<link rel="manifest" href="manifest.webmanifest"/>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-title" content="Boyot Card"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
 <meta property="og:title" content="Abdelrahman Elsabongy – Boyot"/>
 <meta property="og:description" content="Business Development Specialist · Boyot – For Real Estate Software"/>
 <meta property="og:type" content="profile"/>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;}
-body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0f0f0f;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:1.5rem;}
+body{padding-top:max(1.5rem,env(safe-area-inset-top)) !important;padding-bottom:110px !important;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0f0f0f;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:1.5rem;}
 .card{background:#1a1a1a;border-radius:24px;box-shadow:0 12px 48px rgba(0,0,0,0.5);max-width:420px;width:100%;overflow:hidden;border:1px solid #2a2a2a;}
 .bar{height:6px;background:linear-gradient(90deg,#F97316,#fb923c);}
 .lang-btn{position:absolute;top:12px;right:12px;background:rgba(0,0,0,0.62);color:#fff;border:1.5px solid rgba(255,255,255,0.45);border-radius:20px;padding:7px 16px;font-size:13px;font-weight:700;letter-spacing:0.02em;cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 2px 10px rgba(0,0,0,0.35);z-index:10;transition:all 0.2s;}
@@ -47,6 +54,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 .btn-linkedin{background:#0077b5;color:white;}
 .btn-wa{background:#25D366;color:white;}
 .btn-full{grid-column:1/-1;}
+.sticky-save{transition:opacity .25s,transform .25s;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:14px 16px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(to top,rgba(15,15,15,0.98) 60%,rgba(15,15,15,0));display:flex;justify-content:center;}
+.sticky-save.hide{opacity:0;transform:translateY(100%);pointer-events:none;}
+.sticky-save .btn{width:100%;max-width:420px;padding:15px 0;font-size:15px;box-shadow:0 8px 24px rgba(249,115,22,0.35);}
 .addr-link{color:#e5e5e5 !important;text-decoration:none;border-bottom:1px dashed #444;}
 .lang-btn:focus-visible,.btn:focus-visible,a:focus-visible{outline:2px solid #F97316;outline-offset:2px;}
 .btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
@@ -79,7 +89,7 @@ a[dir=ltr]{direction:ltr;unicode-bidi:isolate;}
       </div>
       <div class="info-row">
         <div class="icon-wrap wa"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.122 1.531 5.856L.044 23.516a.75.75 0 00.93.93l5.684-1.493A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.716 9.716 0 01-4.953-1.354l-.355-.211-3.676.965.979-3.572-.232-.368A9.718 9.718 0 012.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/></svg></div>
-        <div><div class="info-label">WhatsApp</div><div class="info-value"><a class="wa-link" href="https://wa.me/201028508489" target="_blank" rel="noopener" dir="ltr" style="display:inline-block;">+20 102 850 8489</a></div></div>
+        <div><div class="info-label">WhatsApp</div><div class="info-value"><a class="wa-link" href="https://wa.me/201028508489?text=Hi%20Abdelrahman%2C%20nice%20to%20meet%20you%21%20I%27m%20" data-wa target="_blank" rel="noopener" dir="ltr" style="display:inline-block;">+20 102 850 8489</a></div></div>
       </div>
       <div class="info-row">
         <div class="icon-wrap"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
@@ -120,13 +130,13 @@ a[dir=ltr]{direction:ltr;unicode-bidi:isolate;}
 
     <hr class="divider"/>
     <div class="cta-grid">
-      <a class="btn btn-primary" href="#" onclick="saveContact();return false;">
+      <a class="btn btn-primary" href="contact.vcf" type="text/vcard">
         <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span id="btnSave">Save Contact</span>
       </a>
       <a class="btn btn-secondary" href="tel:+201028508489">
         <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.07 1.18 2 2 0 012.04 0h3a2 2 0 012 1.72c.127.96.361 1.9.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg><span id="btnCall">Call Now</span>
       </a>
-      <a class="btn btn-wa btn-full" href="https://wa.me/201028508489" target="_blank" rel="noopener">
+      <a class="btn btn-wa btn-full" href="https://wa.me/201028508489?text=Hi%20Abdelrahman%2C%20nice%20to%20meet%20you%21%20I%27m%20" data-wa target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="white" stroke="none" width="15" height="15"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.122 1.531 5.856L.044 23.516a.75.75 0 00.93.93l5.684-1.493A11.942 11.942 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.716 9.716 0 01-4.953-1.354l-.355-.211-3.676.965.979-3.572-.232-.368A9.718 9.718 0 012.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/></svg>
         <span id="btnWa">WhatsApp</span>
       </a>
@@ -142,6 +152,8 @@ a[dir=ltr]{direction:ltr;unicode-bidi:isolate;}
   <div class="bar"></div>
 </div>
 
+<div class="sticky-save"><a class="btn btn-primary" href="contact.vcf" type="text/vcard"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span id="btnSave2">Save Contact</span></a></div>
+
 <script>
 let isAr = false;
 const t = {
@@ -153,7 +165,7 @@ const t = {
     egyptAddr:'1081 Corniche El Nile, Garden City, Cairo, Egypt',
     kuwaitAddr:'15th Floor, Al Andalus Complex, Beirut St, Hawalli, Kuwait',
     btnSave:'Save Contact', btnCall:'Call Now', btnWa:'WhatsApp', btnLi:'Connect on LinkedIn',
-    btnShare:'Share Card', copied:'Link copied', title:'Abdelrahman Elsabongy – Boyot', ariaLang:'Switch to Arabic'
+    btnShare:'Share Card', wa:'https://wa.me/201028508489?text=Hi%20Abdelrahman%2C%20nice%20to%20meet%20you%21%20I%27m%20', copied:'Link copied', title:'Abdelrahman Elsabongy – Boyot', ariaLang:'Switch to Arabic'
   },
   ar: {
     lang:'English', name:'عبدالرحمن الصابونجي', role:'أخصائي تطوير أعمال',
@@ -163,7 +175,7 @@ const t = {
     egyptAddr:'١٠٨١ كورنيش النيل، جاردن سيتي، القاهرة، مصر',
     kuwaitAddr:'الطابق ١٥، مجمع الأندلس، شارع بيروت، حولي، الكويت',
     btnSave:'حفظ جهة الاتصال', btnCall:'اتصل الآن', btnWa:'واتساب', btnLi:'تواصل على لينكدإن',
-    btnShare:'مشاركة الكارت', copied:'تم نسخ الرابط', title:'عبدالرحمن الصابونجي – بيووت', ariaLang:'Switch to English'
+    btnShare:'مشاركة الكارت', wa:'https://wa.me/201028508489?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C%20%D8%B3%D8%B9%D8%AF%D8%AA%20%D8%A8%D9%85%D9%82%D8%A7%D8%A8%D9%84%D8%AA%D9%83%21%20%D8%A3%D9%86%D8%A7%20', copied:'تم نسخ الرابط', title:'عبدالرحمن الصابونجي – بيووت', ariaLang:'Switch to English'
   }
 };
 function toggleLang() {
@@ -186,32 +198,14 @@ function toggleLang() {
   document.getElementById('egyptAddr').textContent = d.egyptAddr;
   document.getElementById('kuwaitAddr').textContent = d.kuwaitAddr;
   document.getElementById('btnSave').textContent = d.btnSave;
+  document.getElementById('btnSave2').textContent = d.btnSave;
   document.getElementById('btnCall').textContent = d.btnCall;
   document.getElementById('btnWa').textContent = d.btnWa;
   document.getElementById('btnLi').textContent = d.btnLi;
   document.getElementById('btnShare').textContent = d.btnShare;
+  document.querySelectorAll('[data-wa]').forEach(a => a.href = d.wa);
   document.getElementById('langBtn').setAttribute('aria-label', d.ariaLang);
   document.title = d.title;
-}
-function saveContact() {
-  const v = [
-    'BEGIN:VCARD','VERSION:3.0',
-    'N:Elsabongy;Abdelrahman;;;','FN:Abdelrahman Elsabongy',
-    'ORG:Boyot – For Real Estate Software','TITLE:Business Development Specialist',
-    'TEL;TYPE=CELL,VOICE:+201028508489',
-    'TEL;TYPE=WORK,VOICE:+20227950070',
-    'EMAIL;TYPE=INTERNET,WORK:asabongy@boyot.app',
-    'URL:https://www.boyot.app',
-    'URL:https://www.linkedin.com/in/abdelrahman-elsabongy-513552289/',
-    'ADR;TYPE=WORK:;;1081 Corniche El Nile, Garden City;Cairo;;;Egypt',
-    'END:VCARD'
-  ].join('\r\n');
-  const blob = new Blob([v], {type:'text/vcard;charset=utf-8'});
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url; a.download = 'Abdelrahman-Elsabongy.vcf';
-  document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 async function shareCard() {
   const d = t[isAr ? 'ar' : 'en'];
@@ -224,6 +218,12 @@ async function shareCard() {
     setTimeout(() => { el.textContent = d.btnShare; }, 1800);
   } catch (e) {}
 }
+// Hide the floating Save button while the main one is on screen
+try {
+  const bar = document.querySelector('.sticky-save');
+  const main = document.getElementById('btnSave').closest('a');
+  new IntersectionObserver(es => es.forEach(e => bar.classList.toggle('hide', e.isIntersecting)), {threshold: 0.4}).observe(main);
+} catch (e) {}
 // Open in Arabic automatically for Arabic-language phones
 try { if ((navigator.language || '').toLowerCase().startsWith('ar')) toggleLang(); } catch (e) {}
 </script>
